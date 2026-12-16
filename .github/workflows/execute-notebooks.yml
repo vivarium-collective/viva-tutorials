@@ -1,0 +1,39 @@
+name: execute-notebooks
+
+# The anti-slop gate: every notebook is run top-to-bottom in a clean env on each
+# push. A failing cell fails the build, so committed outputs can't drift or be faked.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the stack (base + recipe simulator bridges)
+        run: uv sync --extra recipes
+
+      - name: Execute every notebook (fail on any cell error)
+        run: |
+          set -e
+          mkdir -p /tmp/executed
+          for nb in notebooks/*.ipynb; do
+            echo "::group::$nb"
+            uv run jupyter nbconvert --to notebook --execute "$nb" \
+              --output-dir /tmp/executed --ExecutePreprocessor.timeout=600
+            echo "::endgroup::"
+          done
