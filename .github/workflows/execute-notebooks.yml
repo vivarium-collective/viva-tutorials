@@ -17,7 +17,7 @@ jobs:
   execute:
     runs-on: ubuntu-latest
     env:
-      # Notebook 08 pulls vivarium-workbench from git (the studies facade); skip its
+      # Notebook 09 pulls vivarium-workbench from git (the studies facade); skip its
       # npm/loom frontend build — the notebooks never touch the Explorer.
       VIVARIUM_WORKBENCH_SKIP_LOOM_BUILD: "1"
     steps:
@@ -28,8 +28,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install the stack (base + recipe bridges + the study workflow)
-        run: uv sync --extra recipes --extra studies
+      - name: Install graphviz (bigraph-viz shells out to `dot`)
+        run: sudo apt-get update && sudo apt-get install -y graphviz
+
+      - name: Install the stack (base + recipe bridges + study workflow + catalog)
+        run: uv sync --extra recipes --extra studies --extra catalog
 
       - name: Execute every notebook (fail on any cell error)
         run: |
