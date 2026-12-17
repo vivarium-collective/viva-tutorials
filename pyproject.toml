@@ -18,7 +18,7 @@ dependencies = [
 [project.optional-dependencies]
 # Real simulator bridges used by the recipe notebooks (06, 07).
 recipes = [
-    "viva-tellurium==0.2.4",
+    "viva-copasi==0.2.2",
     "viva-cobra",
 ]
 # The study -> investigation -> discovery workflow (notebook 08). Pulls
