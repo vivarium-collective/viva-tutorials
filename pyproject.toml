@@ -21,10 +21,23 @@ recipes = [
     "viva-tellurium==0.2.4",
     "viva-cobra",
 ]
+# The study -> investigation -> discovery workflow (notebook 08). Pulls
+# vivarium-workbench (the vivarium_workbench.studies facade) and, transitively,
+# the discovery engine it uses. Its pins (bigraph-schema>=1.9.1,
+# process-bigraph>=1.11.0) are satisfied by this project's exact pins, so the
+# whole series runs in one env.
+studies = [
+    "vivarium-workbench",
+]
 
 [tool.uv.sources]
 # viva-cobra is not published to PyPI; pin the git commit for reproducibility.
 viva-cobra = { git = "https://github.com/vivarium-collective/viva-cobra", rev = "20e58d2cf8fa41abdd686e6fc1644b56d53df389" }
+# vivarium_workbench.studies — the public study/investigation facade (PR #2108).
+# Git-pinned to the facade commit until it ships in a PyPI release, then swap to a
+# version pin. The loom/npm frontend build is skipped in CI via
+# VIVARIUM_WORKBENCH_SKIP_LOOM_BUILD=1 (the notebooks don't use the Explorer).
+vivarium-workbench = { git = "https://github.com/vivarium-collective/vivarium-workbench", rev = "2d968861a962760a067dc61250bc1f11f8c4674b" }
 
 [build-system]
 requires = ["hatchling"]

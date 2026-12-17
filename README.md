@@ -24,13 +24,14 @@ Read them in order. Each is self-contained and runnable.
 | 5 | [`05-emitters-and-output`](notebooks/05-emitters-and-output.ipynb) | Record state, pull results into a dataframe, plot |
 | 6 | [`06-recipe-wrap-a-simulator`](notebooks/06-recipe-wrap-a-simulator.ipynb) | **Recipe:** wrap a real SBML/ODE simulator as a Process |
 | 7 | [`07-recipe-compose-two-simulators`](notebooks/07-recipe-compose-two-simulators.ipynb) | **Recipe:** couple two simulators into one composite |
-| 8 | [`08-composite-to-study`](notebooks/08-composite-to-study.ipynb) | Turn a composite into an auditable Workbench study |
+| 8 | [`08-composite-to-study`](notebooks/08-composite-to-study.ipynb) | Make a composite a graded study, then an engine-driven investigation |
 
 ## Run them locally
 
 ```bash
-uv sync                 # notebooks 0–5
-uv sync --extra recipes # add the simulator bridges for 6–7
+uv sync                               # notebooks 0–5
+uv sync --extra recipes               # add the simulator bridges for 6–7
+uv sync --extra recipes --extra studies  # add the study/investigation workflow for 8
 uv run jupyter lab
 ```
 
