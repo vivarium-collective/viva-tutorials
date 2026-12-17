@@ -13,6 +13,10 @@ dependencies = [
     "notebook>=7.0",
     "nbconvert>=7.0",
     "ipykernel>=6.0",
+    # Present so tqdm/ray progress bars (pulled transitively by cobra, spatio-flux)
+    # find IProgress during headless execution instead of printing a venv-path
+    # warning to stderr — keeps committed notebook outputs clean.
+    "ipywidgets>=8.0",
 ]
 
 [project.optional-dependencies]
@@ -28,6 +32,14 @@ recipes = [
 # whole series runs in one env.
 studies = [
     "vivarium-workbench",
+]
+# A ready-made composite from the ecosystem catalog (notebook 10). spatio-flux
+# ships @composite_generator demos (diffusion, dynamic FBA) we load, inspect,
+# run, and visualize. Its pins (process-bigraph>=1.8.5, bigraph-schema>=1.4.3)
+# are satisfied by this project's exact pins. Heavy transitive deps (ray, boto3)
+# come from process-bigraph's extras — budget ~30s install.
+catalog = [
+    "spatio-flux==1.5.5",
 ]
 
 [tool.uv.sources]

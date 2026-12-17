@@ -18,22 +18,29 @@ Read them in order. Each is self-contained and runnable.
 |---|----------|----------------|
 | 0 | [`00-hello-vivarium`](notebooks/00-hello-vivarium.ipynb) | Install, run a composite, watch it tick and emit |
 | 1 | [`01-schema-and-state`](notebooks/01-schema-and-state.ipynb) | Types, stores, and the `apply` law — why deltas merge |
-| 2 | [`02-your-first-process`](notebooks/02-your-first-process.ipynb) | Write a `Process`: ports, interval, update |
-| 3 | [`03-steps-vs-processes`](notebooks/03-steps-vs-processes.ipynb) | Steps vs Processes, and when to use which |
-| 4 | [`04-composites-and-wiring`](notebooks/04-composites-and-wiring.ipynb) | Wire processes through a shared store; the scheduler |
-| 5 | [`05-emitters-and-output`](notebooks/05-emitters-and-output.ipynb) | Record state, pull results into a dataframe, plot |
-| 6 | [`06-recipe-wrap-a-simulator`](notebooks/06-recipe-wrap-a-simulator.ipynb) | **Recipe:** wrap a real SBML/ODE simulator as a Process |
-| 7 | [`07-recipe-compose-two-simulators`](notebooks/07-recipe-compose-two-simulators.ipynb) | **Recipe:** couple two simulators into one composite |
-| 8 | [`08-composite-to-study`](notebooks/08-composite-to-study.ipynb) | Make a composite a graded study, then an engine-driven investigation |
+| 2 | [`02-units-and-dimensions`](notebooks/02-units-and-dimensions.ipynb) | Units on port types; the engine converts across wires |
+| 3 | [`03-your-first-process`](notebooks/03-your-first-process.ipynb) | Write a `Process`: ports, interval, update |
+| 4 | [`04-steps-vs-processes`](notebooks/04-steps-vs-processes.ipynb) | Steps vs Processes, and when to use which |
+| 5 | [`05-composites-and-wiring`](notebooks/05-composites-and-wiring.ipynb) | Wire processes through a shared store; draw the bigraph |
+| 6 | [`06-emitters-and-output`](notebooks/06-emitters-and-output.ipynb) | Record state, pull results into a dataframe, plot |
+| 7 | [`07-recipe-wrap-a-simulator`](notebooks/07-recipe-wrap-a-simulator.ipynb) | **Recipe:** wrap a real SBML/ODE simulator as a Process |
+| 8 | [`08-recipe-compose-two-simulators`](notebooks/08-recipe-compose-two-simulators.ipynb) | **Recipe:** couple two simulators into one composite |
+| 9 | [`09-composite-to-study`](notebooks/09-composite-to-study.ipynb) | Grade a composite into a study; viz + test as Steps; then an investigation |
+| 10 | [`10-composite-from-catalog`](notebooks/10-composite-from-catalog.ipynb) | Pull a ready-made composite, inspect and draw it, run and visualize |
 
 ## Run them locally
 
 ```bash
-uv sync                               # notebooks 0–5
-uv sync --extra recipes               # add the simulator bridges for 6–7
-uv sync --extra recipes --extra studies  # add the study/investigation workflow for 8
+uv sync                                  # core notebooks (0–6)
+uv sync --extra recipes                  # add the simulator bridges for 7–8
+uv sync --extra recipes --extra studies  # add the study/investigation workflow for 9
+uv sync --extra recipes --extra studies --extra catalog  # add the ecosystem catalog for 10
 uv run jupyter lab
 ```
+
+Notebooks 5, 9, and 10 draw the bigraph with [`bigraph-viz`](https://github.com/vivarium-collective/bigraph-viz),
+which shells out to [graphviz](https://graphviz.org) — install the `dot` binary
+(`apt-get install graphviz` / `brew install graphviz`) to run those cells.
 
 Or open any notebook in Colab via the badge at the top of the notebook.
 
