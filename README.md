@@ -27,12 +27,13 @@ Read them in order. Each is self-contained and runnable.
 | 8 | [`08-recipe-compose-two-simulators`](notebooks/08-recipe-compose-two-simulators.ipynb) | **Recipe:** couple two simulators into one composite |
 | 9 | [`09-composite-to-study`](notebooks/09-composite-to-study.ipynb) | Grade a composite into a study; viz + test as Steps; then an investigation |
 | 10 | [`10-composite-from-catalog`](notebooks/10-composite-from-catalog.ipynb) | Pull a ready-made composite, inspect and draw it, run and visualize |
+| 11 | [`11-recipe-parameter-estimation-ensemble`](notebooks/11-recipe-parameter-estimation-ensemble.ipynb) | **Recipe:** estimate → ensemble → analyze → visualize as one Step DAG |
 
 ## Run them locally
 
 ```bash
 uv sync                                  # core notebooks (0–6)
-uv sync --extra recipes                  # add the simulator bridges for 7–8
+uv sync --extra recipes                  # add the simulator bridges for 7–8, 11
 uv sync --extra recipes --extra studies  # add the study/investigation workflow for 9
 uv sync --extra recipes --extra studies --extra catalog  # add the ecosystem catalog for 10
 uv run jupyter lab
