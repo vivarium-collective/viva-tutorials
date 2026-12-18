@@ -561,6 +561,15 @@ wheels = [
 ]
 
 [[package]]
+name = "engine-core"
+version = "0.1.0"
+source = { git = "https://github.com/vivarium-collective/engine-core.git?rev=main#031f8ca5114f744362b32805d06d15fbba52f7e5" }
+dependencies = [
+    { name = "bigraph-schema" },
+    { name = "process-bigraph" },
+]
+
+[[package]]
 name = "executing"
 version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2980,19 +2989,16 @@ dependencies = [
 [[package]]
 name = "viva-copasi"
 version = "0.2.2"
-source = { registry = "https://pypi.org/simple" }
+source = { git = "https://github.com/vivarium-collective/viva-copasi?rev=18dce9a76e78b27f71bb52998140c68541026227#18dce9a76e78b27f71bb52998140c68541026227" }
 dependencies = [
     { name = "bigraph-schema" },
     { name = "copasi-basico" },
+    { name = "engine-core" },
     { name = "numpy" },
     { name = "pandas" },
     { name = "process-bigraph" },
     { name = "python-copasi" },
     { name = "pyyaml" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/cf/06/1aec6fe582ded5d0b2f79e30594f77ebc7423775d48bd20efa0c4ab5b134/viva_copasi-0.2.2.tar.gz", hash = "sha256:af6832e2844f785af5edb8b1d187d90018489140849f323516967328b789b9c2", size = 52779, upload-time = "2026-11-04T19:24:12.723Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/1f/ad/3dddec5fa2c7cfcfa29f7c122ebc1277b2f6231ca4faaaf7f1f6e00f7858/viva_copasi-0.2.2-py3-none-any.whl", hash = "sha256:1c9aed01aa46bc68ea9c9f21ce5d5cec6fd46a7350e62cf0287e2b37f8a71428", size = 39399, upload-time = "2026-11-04T19:24:11.507Z" },
 ]
 
 [[package]]
@@ -3135,7 +3141,7 @@ requires-dist = [
     { name = "process-bigraph", specifier = "==1.11.2" },
     { name = "spatio-flux", marker = "extra == 'catalog'", specifier = "==1.5.5" },
     { name = "viva-cobra", marker = "extra == 'recipes'", git = "https://github.com/vivarium-collective/viva-cobra?rev=20e58d2cf8fa41abdd686e6fc1644b56d53df389" },
-    { name = "viva-copasi", marker = "extra == 'recipes'", specifier = "==0.2.2" },
+    { name = "viva-copasi", marker = "extra == 'recipes'", git = "https://github.com/vivarium-collective/viva-copasi?rev=18dce9a76e78b27f71bb52998140c68541026227" },
     { name = "vivarium-workbench", marker = "extra == 'studies'", git = "https://github.com/vivarium-collective/vivarium-workbench?rev=2d968861a962760a067dc61250bc1f11f8c4674b" },
 ]
 provides-extras = ["recipes", "studies", "catalog"]
