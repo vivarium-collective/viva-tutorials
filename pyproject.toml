@@ -22,7 +22,7 @@ dependencies = [
 [project.optional-dependencies]
 # Real simulator bridges used by the recipe notebooks (07, 08, 11).
 recipes = [
-    "viva-copasi",
+    "viva-copasi>=0.3.0",
     "viva-cobra",
 ]
 # The study -> investigation -> discovery workflow (notebook 08). Pulls
@@ -45,11 +45,6 @@ catalog = [
 [tool.uv.sources]
 # viva-cobra is not published to PyPI; pin the git commit for reproducibility.
 viva-cobra = { git = "https://github.com/vivarium-collective/viva-cobra", rev = "20e58d2cf8fa41abdd686e6fc1644b56d53df389" }
-# Notebook 11's ParameterEstimationStep needs the fix in viva-copasi#45 (overwrite-typed
-# outputs + ignore the empty experiment_data that fill() injects), merged to main but not
-# yet on PyPI. Git-pin to that merge commit until a release ships it, then swap back to a
-# version pin (it also carries #39-#44, additive to the UTC steps notebooks 07/08 use).
-viva-copasi = { git = "https://github.com/vivarium-collective/viva-copasi", rev = "18dce9a76e78b27f71bb52998140c68541026227" }
 # vivarium_workbench.studies — the public study/investigation facade (PR #2108).
 # Git-pinned to the facade commit until it ships in a PyPI release, then swap to a
 # version pin. The loom/npm frontend build is skipped in CI via
