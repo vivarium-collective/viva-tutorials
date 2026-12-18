@@ -561,15 +561,6 @@ wheels = [
 ]
 
 [[package]]
-name = "engine-core"
-version = "0.1.0"
-source = { git = "https://github.com/vivarium-collective/engine-core.git?rev=main#031f8ca5114f744362b32805d06d15fbba52f7e5" }
-dependencies = [
-    { name = "bigraph-schema" },
-    { name = "process-bigraph" },
-]
-
-[[package]]
 name = "executing"
 version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2988,17 +2979,21 @@ dependencies = [
 
 [[package]]
 name = "viva-copasi"
-version = "0.2.2"
-source = { git = "https://github.com/vivarium-collective/viva-copasi?rev=18dce9a76e78b27f71bb52998140c68541026227#18dce9a76e78b27f71bb52998140c68541026227" }
+version = "0.3.0"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bigraph-schema" },
     { name = "copasi-basico" },
-    { name = "engine-core" },
     { name = "numpy" },
     { name = "pandas" },
     { name = "process-bigraph" },
     { name = "python-copasi" },
     { name = "pyyaml" },
+    { name = "viva-engine-core" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ea/3b/347b3c63348fa8091d99dda0d77f84433df4dffc64a6946e11b6b85981a3/viva_copasi-0.3.0.tar.gz", hash = "sha256:09d7340983da407c99da79d2623b7980ca25d658aec2604f11c1d5a8d0dadb57", size = 61885, upload-time = "2026-12-18T13:25:29.101Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c2/d5/7986e3d837e4d458cfb33deb0f4c0747101b5f108d2df1714828071a6b79/viva_copasi-0.3.0-py3-none-any.whl", hash = "sha256:d0e10c3556bdde4f50dac08109c3584b9f1a90cea5477cd6d197ed761f5f5827", size = 45554, upload-time = "2026-12-18T13:25:28.027Z" },
 ]
 
 [[package]]
@@ -3076,6 +3071,19 @@ xarray = [
 ]
 
 [[package]]
+name = "viva-engine-core"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "bigraph-schema" },
+    { name = "process-bigraph" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e3/98/a5377641954e5c3e2cbb31f8ce35177476426f5bcaf45f9466a47b4578c9/viva_engine_core-0.2.0.tar.gz", hash = "sha256:1488afe94ed1d9645c21fcfd92254b8b7dc3a2adfb25654b3a7ff00f1f044d1b", size = 11464, upload-time = "2026-12-18T13:22:41.097Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/32/a3/87ac8695466afe45b5977dfb64633f984fe65c0fdab3b1b0c99c753d63a8/viva_engine_core-0.2.0-py3-none-any.whl", hash = "sha256:7547dd896c9f2c62941d33e727a15fb4275b1a730013f20afefdd13ad721534f", size = 10392, upload-time = "2026-12-18T13:22:40.202Z" },
+]
+
+[[package]]
 name = "viva-superpowers"
 version = "0.36.0"
 source = { git = "https://github.com/vivarium-collective/viva-superpowers.git?branch=main#85486b26c274f2eedd81df89b24d7bf3398967ec" }
@@ -3141,7 +3149,7 @@ requires-dist = [
     { name = "process-bigraph", specifier = "==1.11.2" },
     { name = "spatio-flux", marker = "extra == 'catalog'", specifier = "==1.5.5" },
     { name = "viva-cobra", marker = "extra == 'recipes'", git = "https://github.com/vivarium-collective/viva-cobra?rev=20e58d2cf8fa41abdd686e6fc1644b56d53df389" },
-    { name = "viva-copasi", marker = "extra == 'recipes'", git = "https://github.com/vivarium-collective/viva-copasi?rev=18dce9a76e78b27f71bb52998140c68541026227" },
+    { name = "viva-copasi", marker = "extra == 'recipes'", specifier = ">=0.3.0" },
     { name = "vivarium-workbench", marker = "extra == 'studies'", git = "https://github.com/vivarium-collective/vivarium-workbench?rev=2d968861a962760a067dc61250bc1f11f8c4674b" },
 ]
 provides-extras = ["recipes", "studies", "catalog"]
