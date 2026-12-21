@@ -25,17 +25,18 @@ Read them in order. Each is self-contained and runnable.
 | 6 | [`06-emitters-and-output`](notebooks/06-emitters-and-output.ipynb) | Record state, pull results into a dataframe, plot |
 | 7 | [`07-recipe-wrap-a-simulator`](notebooks/07-recipe-wrap-a-simulator.ipynb) | **Recipe:** wrap a real SBML/ODE simulator as a Process |
 | 8 | [`08-recipe-compose-two-simulators`](notebooks/08-recipe-compose-two-simulators.ipynb) | **Recipe:** couple two simulators into one composite |
-| 9 | [`09-composite-to-study`](notebooks/09-composite-to-study.ipynb) | Grade a composite into a study; viz + test as Steps; then an investigation |
+| 9 | [`09-templates-and-holes`](notebooks/09-templates-and-holes.ipynb) | Templates with open **sites** (holes): design a composite with a slot left open, inspect it, fill it, build and run |
 | 10 | [`10-composite-from-catalog`](notebooks/10-composite-from-catalog.ipynb) | Pull a ready-made composite, inspect and draw it, run and visualize |
 | 11 | [`11-recipe-parameter-estimation-ensemble`](notebooks/11-recipe-parameter-estimation-ensemble.ipynb) | **Recipe:** estimate → ensemble → analyze → visualize as one Step DAG |
 | 12 | [`12-process-contracts`](notebooks/12-process-contracts.ipynb) | Design-by-contract: `requires`/`ensures`/cost on a Process, wire discharge, a derived composite contract, and runtime enforcement |
+| 13 | [`13-studies-and-investigations`](notebooks/13-studies-and-investigations.ipynb) | The capstone: a study is a composite with a model site, an investigation is one site per member; grade a composite into evidence and drive an investigation |
 
 ## Run them locally
 
 ```bash
-uv sync                                  # core notebooks (0–6)
+uv sync                                  # core notebooks (0–6, 9, 12)
 uv sync --extra recipes                  # add the simulator bridges for 7–8, 11
-uv sync --extra recipes --extra studies  # add the study/investigation workflow for 9
+uv sync --extra recipes --extra studies  # add the study/investigation workflow for 13
 uv sync --extra recipes --extra studies --extra catalog  # add the ecosystem catalog for 10
 uv run jupyter lab
 ```
