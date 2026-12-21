@@ -173,7 +173,7 @@ wheels = [
 
 [[package]]
 name = "bigraph-schema"
-version = "1.9.1"
+version = "1.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
@@ -182,9 +182,9 @@ dependencies = [
     { name = "pint" },
     { name = "plum-dispatch" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/31/e3/21315d20c3f60c31557bfaf9f918375933322269a9bca2bd6b0237e5258f/bigraph_schema-1.9.1.tar.gz", hash = "sha256:a70e20eb540f644bc5f1c993f3bb77dde162cb1b7915af3fc0befb9e0560281d", size = 188897, upload-time = "2026-12-13T18:08:31.579Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c6/bc/fdd8ac7a1e46bb5ca9fa0f8a24b92a22c4992457c41b8aea97a094ba0858/bigraph_schema-1.10.0.tar.gz", hash = "sha256:9c41af774b8fc903e8bce5485e049577ceefd127095a26bff476e56705607c8b", size = 206185, upload-time = "2026-12-21T20:01:47.993Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b6/60/76ffb573c8265df4054e239c6a57cbb96fcba02d924196dd27dc60a86cf1/bigraph_schema-1.9.1-py3-none-any.whl", hash = "sha256:a665317b243236093ce950ebd44c30738e9a0224ea107967d6b2b2e9b3776e72", size = 185247, upload-time = "2026-12-13T18:08:30.414Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/57/7df0a728ab9e7cef305c813a164abbd25cb24a6b214f37ef31521cac9c27/bigraph_schema-1.10.0-py3-none-any.whl", hash = "sha256:18cf832ab305d2668e66b5f5f25b37ac0b3a0b5eb142b6a6f73b84dbf4ecb0d0", size = 196927, upload-time = "2026-12-21T20:01:46.464Z" },
 ]
 
 [[package]]
@@ -1808,6 +1808,26 @@ wheels = [
 ]
 
 [[package]]
+name = "pbg-basic-processes"
+version = "0.3.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "bigraph-schema" },
+    { name = "numpy" },
+    { name = "process-bigraph" },
+    { name = "sympy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/b7/5c/b7dd36afdb3ff0a5ba7149b94939faf5d79ce6b4452080b59536d1943a9a/pbg_basic_processes-0.3.0.tar.gz", hash = "sha256:3f761b00c7d501b9944277ff2c5a062885297ad9ba3d26ab4aca84f76963b8a6", size = 15825, upload-time = "2026-10-10T01:04:55.477Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/59/75/a531a33eedfe78e4d8daefdece1aec586ff2f4d9cbdd407b02ef7e71ba1d/pbg_basic_processes-0.3.0-py3-none-any.whl", hash = "sha256:d6c3245aca0cfbbb581b34bf6c09d34558a9da1c7af9587eeb4d5145b9a39ebc", size = 16247, upload-time = "2026-10-10T01:04:54.225Z" },
+]
+
+[package.optional-dependencies]
+plotting = [
+    { name = "matplotlib" },
+]
+
+[[package]]
 name = "pbg-superpowers"
 version = "0.31.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1969,16 +1989,16 @@ wheels = [
 
 [[package]]
 name = "process-bigraph"
-version = "1.11.2"
+version = "1.12.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bigraph-schema" },
     { name = "pint" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e8/80/db8b9f06ba2dbb91ee1f83847f48539e7244e0037ff81ee25b33a5609da1/process_bigraph-1.11.2.tar.gz", hash = "sha256:1157bb80699c7cfca772d7145660c6111a7c3869e5eac752cef89a02e603d431", size = 264101, upload-time = "2026-11-24T05:15:52.169Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/72/ea/2ac1cb9e40200d7494797e60ad87a13254872ab18bb90e1cb24be0049e15/process_bigraph-1.12.0.tar.gz", hash = "sha256:b93b616f3c70011b95d5e9e41303b5b0558ae9993615002aba9b864a7d8cf563", size = 283030, upload-time = "2026-12-21T20:10:20.513Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/d2/b9774e37ddae62a7f450061a7bf867e822401d2889d387faf74b16efa828/process_bigraph-1.11.2-py3-none-any.whl", hash = "sha256:e1e1cfe9e91d0ead1cf585d30efa6747e2c3917901415bc5dcd8eb75ba7b4865", size = 280195, upload-time = "2026-11-24T05:15:50.407Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/83/8059e15f178a1bdb92de83f20ad5307989b98636056154438229bbd8574f/process_bigraph-1.12.0-py3-none-any.whl", hash = "sha256:0836a8cd8a914e537f1871836e635f609906f277448438d37269bb20c526f792", size = 294668, upload-time = "2026-12-21T20:10:19.081Z" },
 ]
 
 [package.optional-dependencies]
@@ -3121,7 +3141,9 @@ dependencies = [
     { name = "nbconvert" },
     { name = "notebook" },
     { name = "pandas" },
+    { name = "pbg-basic-processes", extra = ["plotting"] },
     { name = "process-bigraph" },
+    { name = "scipy" },
 ]
 
 [package.optional-dependencies]
@@ -3138,7 +3160,7 @@ studies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "bigraph-schema", specifier = "==1.9.1" },
+    { name = "bigraph-schema", specifier = "==1.10.0" },
     { name = "bigraph-viz", specifier = "==2.0.3" },
     { name = "ipykernel", specifier = ">=6.0" },
     { name = "ipywidgets", specifier = ">=8.0" },
@@ -3146,7 +3168,9 @@ requires-dist = [
     { name = "nbconvert", specifier = ">=7.0" },
     { name = "notebook", specifier = ">=7.0" },
     { name = "pandas", specifier = ">=2.0" },
-    { name = "process-bigraph", specifier = "==1.11.2" },
+    { name = "pbg-basic-processes", extras = ["plotting"], specifier = ">=0.3.0" },
+    { name = "process-bigraph", specifier = "==1.12.0" },
+    { name = "scipy", specifier = ">=1.11" },
     { name = "spatio-flux", marker = "extra == 'catalog'", specifier = "==1.5.5" },
     { name = "viva-cobra", marker = "extra == 'recipes'", git = "https://github.com/vivarium-collective/viva-cobra?rev=20e58d2cf8fa41abdd686e6fc1644b56d53df389" },
     { name = "viva-copasi", marker = "extra == 'recipes'", specifier = ">=0.3.0" },

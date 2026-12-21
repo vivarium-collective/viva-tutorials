@@ -30,11 +30,15 @@ Read them in order. Each is self-contained and runnable.
 | 11 | [`11-recipe-parameter-estimation-ensemble`](notebooks/11-recipe-parameter-estimation-ensemble.ipynb) | **Recipe:** estimate → ensemble → analyze → visualize as one Step DAG |
 | 12 | [`12-process-contracts`](notebooks/12-process-contracts.ipynb) | Design-by-contract: `requires`/`ensures`/cost on a Process, wire discharge, a derived composite contract, and runtime enforcement |
 | 13 | [`13-studies-and-investigations`](notebooks/13-studies-and-investigations.ipynb) | The capstone: a study is a composite with a model site, an investigation is one site per member; grade a composite into evidence and drive an investigation |
+| 14 | [`14-recipe-wrap-an-ode-solver`](notebooks/14-recipe-wrap-an-ode-solver.ipynb) | **Recipe:** the wrapping pattern at its lightest — expose `scipy.integrate.odeint` as a Process |
+| 15 | [`15-declarative-math`](notebooks/15-declarative-math.ipynb) | Define processes from math expressions (`MathExpressionStep` + `Tick`): auto-ordered pipelines, continuous signals → events |
+| 16 | [`16-graph-rewrite-reactions`](notebooks/16-graph-rewrite-reactions.ipynb) | Reaction rules that rewire the bigraph itself — add/remove/bond nodes, run to quiescence, and watch the topology change |
+| 17 | [`17-the-type-system-up-close`](notebooks/17-the-type-system-up-close.ipynb) | Inspect types, generate defaults, `fill` partial state, register your own type, and draw a typed instance |
 
 ## Run them locally
 
 ```bash
-uv sync                                  # core notebooks (0–6, 9, 12)
+uv sync                                  # core notebooks (0–6, 9, 12, 14–17)
 uv sync --extra recipes                  # add the simulator bridges for 7–8, 11
 uv sync --extra recipes --extra studies  # add the study/investigation workflow for 13
 uv sync --extra recipes --extra studies --extra catalog  # add the ecosystem catalog for 10
