@@ -28,6 +28,7 @@ Read them in order. Each is self-contained and runnable.
 | 9 | [`09-composite-to-study`](notebooks/09-composite-to-study.ipynb) | Grade a composite into a study; viz + test as Steps; then an investigation |
 | 10 | [`10-composite-from-catalog`](notebooks/10-composite-from-catalog.ipynb) | Pull a ready-made composite, inspect and draw it, run and visualize |
 | 11 | [`11-recipe-parameter-estimation-ensemble`](notebooks/11-recipe-parameter-estimation-ensemble.ipynb) | **Recipe:** estimate → ensemble → analyze → visualize as one Step DAG |
+| 12 | [`12-process-contracts`](notebooks/12-process-contracts.ipynb) | Design-by-contract: `requires`/`ensures`/cost on a Process, wire discharge, a derived composite contract, and runtime enforcement |
 
 ## Run them locally
 
