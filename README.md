@@ -29,6 +29,7 @@ Read them in order. Each is self-contained and runnable.
 | 10 | [`10-composite-from-catalog`](notebooks/10-composite-from-catalog.ipynb) | Pull a ready-made composite, inspect and draw it, run and visualize |
 | 11 | [`11-recipe-parameter-estimation-ensemble`](notebooks/11-recipe-parameter-estimation-ensemble.ipynb) | **Recipe:** estimate → ensemble → analyze → visualize as one Step DAG |
 | 12 | [`12-process-contracts`](notebooks/12-process-contracts.ipynb) | Design-by-contract: `requires`/`ensures`/cost on a Process, wire discharge, a derived composite contract, and runtime enforcement |
+| 13 | [`13-contract-enforcement-in-depth`](notebooks/13-contract-enforcement-in-depth.ipynb) | Contracts in practice: a full wiring audit (the three failure modes), the derived composite contract, invariants, `observe` vs `enforce` at runtime, and weakest-link trust |
 
 ## Run them locally
 
